@@ -1,0 +1,2 @@
+# kaancore
+kendim için
