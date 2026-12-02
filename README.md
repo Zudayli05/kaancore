@@ -1,2 +1,2 @@
-# kaancore
+# KaanCore
 kendim için
